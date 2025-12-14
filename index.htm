@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CloudIDE</title>
+        <style>
+            #actions {
+                padding: 30px;
+            }
+            #actions button {
+                padding: 8px 14px;
+                border: none;
+                border-radius: 8px;
+                background: #4a71f0;
+                color: white;
+                font-size: 14px;
+                cursor: pointer;
+                transition: background 0.2s ease, transform 0.1s ease;
+            }
+
+            #actions button:hover {
+                background: #3d5fd1;
+            }
+
+            #actions button:active {
+                transform: scale(0.97);
+            }
+
+            #actions input[type="text"],
+            #actions input[type="password"] {
+                padding: 8px 10px;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                font-size: 14px;
+                width: 180px;
+                transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            }
+        </style>
+    </head>
+    <body style="margin:0">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js"></script>
+        <script src="app.js" defer></script>
+        
+        <div style="display:flex;width:100%; height:100vh;">
+            <div id="editor" style="flex:1;"></div>
+
+            <div style="flex:1; display:flex; flex-direction:column;">
+                <pre id="output" style="background:#000;color:#0f0;padding:10px;height:50vh;overflow:auto;flex:1;margin:0;"></pre>
+
+                <div id="actions" style="height:50%;">
+                    <button id="run">Run</button>
+                    <br>
+                    <br>
+                    <br>
+                    <button id="list">List Files</button>
+                    <button id="list-users">List Users</button>
+                    <br>
+                    <br>
+                    <br>
+                    <input id="file-name" type="text" placeholder="File Name (no extension)" />
+                    <br>
+                    <br>
+                    <button id="open">Open</button>
+                    <button id="save">Save</button>
+                    <br>
+                    <br>
+                    <br>
+                    <input id="username" type="text" placeholder="Username"/>
+                    <input id="password" type="text" placeholder="Password"/>
+                    <br>
+                    <br>
+                    <button id="create">Create User</button>
+                    <button id="login">Login</button>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
